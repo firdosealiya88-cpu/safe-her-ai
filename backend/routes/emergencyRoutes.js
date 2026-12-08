@@ -8,7 +8,7 @@ import {
     createAlert,
     getAlerts,
     resolveAlert
-} from "../controllers/emergencyController.js";
+} from "../controllers/emergencycontroller.js";
 
 const router = express.Router();
 
