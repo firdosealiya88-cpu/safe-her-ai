@@ -1,11 +1,10 @@
-
-import express from "express";
+﻿import express from "express";
 import authMiddleware from "../middleware/authMiddleware.js";
 import {
-  startJourney,
-  getActiveJourney,
-  completeJourney
-} from "../controllers/journeyController.js";
+    startJourney,
+    getActiveJourney,
+    completeJourney
+} from "../controllers/journeycontroller.js";
 
 const router = express.Router();
 
