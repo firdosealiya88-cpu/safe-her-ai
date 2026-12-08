@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+﻿import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import {
     ShieldAlert,
@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 import API from "../services/api";
-import "./EmergencyCenter.css";
+import "./emergencycenter.css";
 
 function EmergencyCenter() {
     const [contacts, setContacts] = useState([]);

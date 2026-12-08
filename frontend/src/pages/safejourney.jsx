@@ -1,4 +1,4 @@
-
+﻿
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import L from "leaflet";
@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 
 import API from "../services/api";
-import "./SafeJourney.css";
+import "./safejourney.css";
 
 const distanceBetween = (a, b) => {
     const R = 6371000;
@@ -757,7 +757,7 @@ function SafeJourney() {
                                     {lastLocation && (
                                         <p className="journey-disclaimer">
                                             Last location update: {lastLocation.time}
-                                            {" · "}
+                                            {" Â· "}
                                             GPS accuracy: approximately {lastLocation.accuracy} m
                                         </p>
                                     )}
