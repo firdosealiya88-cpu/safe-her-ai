@@ -5,8 +5,8 @@ import TrackReports from "./pages/TrackReports";
 import ReportIncident from "./pages/ReportIncident";
 import Dashboard from "./pages/Dashboard";
 import AdminDashboard from "./pages/AdminDashboard";
-import SafeJourney from "./pages/SafeJourney";
-import EmergencyCenter from "./pages/EmergencyCenter";
+import SafeJourney from "./pages/safejourney";
+import EmergencyCenter from "./pages/emergencycenter";
 import SafetyResources from "./pages/SafetyResources";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
@@ -143,3 +143,5 @@ function App() {
 }
 
 export default App;
+
+
