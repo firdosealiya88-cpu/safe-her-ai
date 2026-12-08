@@ -1,24 +1,23 @@
-
-import axios from "axios";
+﻿import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5000/api"
+    baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
+    headers: {
+        "Content-Type": "application/json"
+    }
 });
 
-API.interceptors.request.use((config) => {
-    const token = sessionStorage.getItem("token");
+API.interceptors.request.use(
+    (config) => {
+        const token = sessionStorage.getItem("token");
 
-    if (token) {
-        config.headers.Authorization = `Bearer ${token}`;
-    }
+        if (token) {
+            config.headers.Authorization = `Bearer ${token}`;
+        }
 
-    if (config.data instanceof FormData) {
-        config.headers.delete?.("Content-Type");
-        delete config.headers["Content-Type"];
-        delete config.headers["content-type"];
-    }
-
-    return config;
-});
+        return config;
+    },
+    (error) => Promise.reject(error)
+);
 
 export default API;
