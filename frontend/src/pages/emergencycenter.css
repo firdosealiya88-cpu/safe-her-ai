@@ -1,0 +1,341 @@
+.emergency-page {
+    min-height: 100vh;
+    background: #f4f7f5;
+    color: #183329;
+}
+
+.emergency-header {
+    background: #14532d;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.emergency-back {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.emergency-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.emergency-content {
+    width: min(1100px, 92%);
+    margin: 35px auto;
+}
+
+.emergency-intro {
+    margin-bottom: 28px;
+}
+
+.emergency-intro h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.emergency-intro p,
+.emergency-section p {
+    color: #64746b;
+    line-height: 1.6;
+}
+
+.emergency-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.emergency-action-card,
+.emergency-section {
+    background: white;
+    padding: 24px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.emergency-action-card h2 {
+    font-size: 19px;
+    margin: 14px 0 8px;
+}
+
+.emergency-action-card p {
+    min-height: 65px;
+    color: #64746b;
+    line-height: 1.5;
+}
+
+.sos-card {
+    border-top: 4px solid #dc2626;
+}
+
+.silent-card {
+    border-top: 4px solid #7c3aed;
+}
+
+.sos-button,
+.silent-button,
+.call-button,
+.feature-button,
+.contact-form button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.sos-button {
+    background: #dc2626;
+}
+
+.silent-button {
+    background: #7c3aed;
+}
+
+.call-button {
+    background: #14532d;
+}
+
+.feature-button,
+.contact-form button {
+    background: #166534;
+}
+
+.emergency-section {
+    margin-top: 24px;
+}
+
+.emergency-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) auto;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.contact-form input {
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #d5ded8;
+    border-radius: 8px;
+}
+
+.contact-list,
+.alert-list {
+    display: grid;
+    gap: 10px;
+}
+
+.contact-item,
+.alert-item {
+    border: 1px solid #e3e9e5;
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.contact-item div,
+.alert-item div {
+    display: grid;
+    gap: 5px;
+}
+
+.contact-item span,
+.alert-item span,
+.contact-item small,
+.alert-item small {
+    color: #64746b;
+}
+
+.contact-item button {
+    border: none;
+    color: #dc2626;
+    background: transparent;
+    cursor: pointer;
+}
+
+.alert-item button {
+    background: #166534;
+    color: white;
+    border: none;
+    padding: 9px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.emergency-success,
+.emergency-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.emergency-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.emergency-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.emergency-mode-banner {
+    background: #7f1d1d;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.emergency-mode-banner div {
+    flex: 1;
+}
+
+.emergency-mode-banner p {
+    margin-top: 5px;
+    color: #fee2e2;
+}
+
+.emergency-mode-banner button {
+    padding: 9px 14px;
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.monitoring-indicator {
+    margin-left: 12px;
+    color: #166534;
+    font-weight: 600;
+}
+
+.monitoring-status {
+    margin: 15px 0;
+    color: #166534;
+}
+
+.emergency-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.emergency-modal {
+    background: white;
+    width: min(460px, 100%);
+    padding: 28px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.emergency-modal > svg {
+    color: #dc2626;
+}
+
+.emergency-modal h2 {
+    margin: 14px 0;
+}
+
+.emergency-modal p {
+    color: #64746b;
+    line-height: 1.6;
+}
+
+.emergency-modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.emergency-modal-actions button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.emergency-modal-actions button:last-child {
+    color: white;
+    background: #dc2626;
+}
+
+.emergency-footer {
+    padding: 25px;
+    text-align: center;
+    color: #64746b;
+}
+
+.emergency-loading {
+    padding: 50px;
+    text-align: center;
+}
+
+@media (max-width: 850px) {
+    .emergency-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .emergency-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .emergency-intro h1 {
+        font-size: 26px;
+    }
+
+    .contact-item,
+    .alert-item {
+        align-items: flex-start;
+    }
+
+    .emergency-mode-banner {
+        flex-wrap: wrap;
+    }
+}

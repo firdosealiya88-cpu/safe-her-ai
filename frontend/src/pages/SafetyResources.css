@@ -1,0 +1,27 @@
+﻿.safety-resources-page{min-height:100vh;background:#f3f7f4;color:#183326;font-family:Arial,sans-serif}
+.sr-header{height:68px;background:#fff;border-bottom:1px solid #e2eae4;display:flex;align-items:center;justify-content:space-between;padding:0 5%;gap:15px}
+.sr-back,.sr-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:#17613b;font-weight:700}
+.sr-brand{font-size:22px}.sr-mode{font-size:12px;font-weight:700;color:#17613b;background:#e8f5eb;padding:9px 13px;border-radius:20px}
+.sr-main{max-width:1150px;margin:auto;padding:30px 22px 55px}
+.sr-hero{background:linear-gradient(120deg,#14532d,#398653);border-radius:18px;padding:35px;color:white;display:flex;justify-content:space-between;align-items:center}
+.sr-eyebrow{font-size:12px;letter-spacing:2px;font-weight:700}.sr-hero h1{font-size:32px;margin:12px 0}.sr-hero p{margin:0;line-height:1.6;max-width:650px}
+.sr-gps-card,.sr-section{background:#fff;border:1px solid #e2eae4;border-radius:16px;padding:25px;margin-top:24px}
+.sr-gps-heading{display:flex;align-items:center;gap:14px;color:#17613b}.sr-gps-heading h2,.sr-section h2{margin:0 0 7px;color:#183326}.sr-gps-heading p,.sr-section-title p{margin:0;color:#718078;font-size:14px;line-height:1.5}
+.sr-primary-btn{margin-top:20px;border:0;border-radius:9px;background:#17613b;color:#fff;padding:13px 20px;display:inline-flex;align-items:center;gap:9px;font-weight:700;cursor:pointer}.sr-primary-btn:disabled{opacity:.65;cursor:wait}
+.sr-message{color:#a33b2c;background:#fff1ed;padding:12px;border-radius:8px;margin-top:15px}
+.sr-coordinates{display:flex;align-items:center;gap:7px;color:#17613b;font-size:13px;margin:18px 0 10px}
+.sr-map{height:360px;border-radius:12px;overflow:hidden;border:1px solid #dce5de}.sr-map iframe{width:100%;height:100%;border:0}
+.sr-external-link,.sr-place-card a,.sr-search-links a{color:#17613b;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;margin-top:12px}
+.sr-section-title{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}
+.sr-filters{display:flex;gap:6px;flex-wrap:wrap}.sr-filters button{border:1px solid #d5e2d8;background:#fff;color:#45614f;border-radius:20px;padding:8px 13px;cursor:pointer}.sr-filters button.selected{background:#17613b;color:white;border-color:#17613b}
+.sr-place-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.sr-place-card{display:flex;gap:13px;padding:17px;border:1px solid #e4ebe5;border-radius:12px;color:#17613b;min-width:0}
+.sr-place-card h3,.sr-helpline-card h3{margin:0 0 6px;color:#183326;font-size:16px}.sr-place-card span{font-size:12px;color:#17613b;font-weight:700}.sr-place-card p,.sr-helpline-card p{font-size:13px;color:#718078;margin:7px 0}
+.sr-helpline-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sr-helpline-card{border:1px solid #e4ebe5;border-radius:12px;padding:17px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sr-call{display:inline-flex;align-items:center;gap:7px;background:#eaf5ed;color:#17613b;text-decoration:none;padding:10px 13px;border-radius:9px;font-weight:800;white-space:nowrap}
+.sr-search-links{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
+.sr-warning{display:flex;gap:12px;align-items:flex-start;background:#fff5e8;border:1px solid #f1dfc2;border-radius:12px;padding:17px;margin-top:22px;color:#80551c}.sr-warning p{margin:0;line-height:1.55;font-size:13px}
+.sr-privacy{text-align:center;color:#77857b;font-size:12px;line-height:1.6;margin:20px auto 0;max-width:850px}
+.sr-spin{animation:srspin 1s linear infinite}@keyframes srspin{to{transform:rotate(360deg)}}
+@media(max-width:700px){.sr-header{padding:0 15px}.sr-back{font-size:12px}.sr-brand{font-size:18px}.sr-main{padding:18px 13px 35px}.sr-hero{padding:25px 20px}.sr-hero h1{font-size:25px}.sr-place-grid,.sr-helpline-grid{grid-template-columns:1fr}.sr-section-title{align-items:flex-start;flex-direction:column}.sr-map{height:280px}.sr-helpline-card{align-items:flex-start;flex-direction:column}}
