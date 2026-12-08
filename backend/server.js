@@ -1,5 +1,4 @@
-
-import dotenv from "dotenv";
+﻿import dotenv from "dotenv";
 dotenv.config();
 
 import express from "express";
@@ -20,25 +19,35 @@ const app = express();
 
 app.use(helmet());
 
+const allowedOrigins = [
+    "http://localhost:5173",
+    "https://safe-her-ai-five.vercel.app",
+    ...(process.env.FRONTEND_URL || "")
+        .split(",")
+        .map(url => url.trim())
+        .filter(Boolean)
+];
+
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: (origin, callback) => {
+        if (!origin || allowedOrigins.includes(origin)) {
+            return callback(null, true);
+        }
+        return callback(new Error("CORS: Origin not allowed"));
+    },
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"]
 }));
 
 app.use(express.json());
 
-/* EXISTING API ROUTES */
 app.use("/api/auth", authRoutes);
 app.use("/api/incidents", incidentRoutes);
 app.use("/api/admin", adminRoutes);
 app.use("/api/journeys", journeyRoutes);
 app.use("/api/emergency", emergencyRoutes);
-
-/* NEW FEATURE: TRUSTED CIRCLE */
 app.use("/api/trusted-circle", trustedCircleRoutes);
 
-/* PROTECTED USER PROFILE */
 app.get("/api/auth/profile", authMiddleware, (req, res) => {
     res.json({
         status: "Success",
@@ -47,7 +56,6 @@ app.get("/api/auth/profile", authMiddleware, (req, res) => {
     });
 });
 
-/* HOME */
 app.get("/", (req, res) => {
     res.json({
         message: "Women Safety Incident Reporting API is running!",
@@ -55,7 +63,6 @@ app.get("/", (req, res) => {
     });
 });
 
-/* HEALTH CHECK */
 app.get("/api/health", (req, res) => {
     res.json({
         server: "Online",
@@ -63,13 +70,11 @@ app.get("/api/health", (req, res) => {
     });
 });
 
-/* DATABASE TEST */
 app.get("/api/db-test", async (req, res) => {
     try {
         const [rows] = await db.query(
             "SELECT DATABASE() AS database_name"
         );
-
         res.json({
             status: "Success",
             message: "MySQL connected successfully!",
@@ -77,7 +82,6 @@ app.get("/api/db-test", async (req, res) => {
         });
     } catch (error) {
         console.error("Database connection error:", error.message);
-
         res.status(500).json({
             status: "Error",
             message: "Database connection failed"
@@ -85,7 +89,6 @@ app.get("/api/db-test", async (req, res) => {
     }
 });
 
-/* SERVER */
 const PORT = process.env.PORT || 5000;
 
 const server = app.listen(PORT, () => {
